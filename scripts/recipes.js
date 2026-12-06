@@ -101,8 +101,10 @@ class RecipeController {
     }
 
     this.getActiveRecipeButton().classList.remove("font-bold", "text-xl");
+    this.getActiveRecipeButton().classList.add("dark:text-gray-300", "text-gray-800");
     oldRecipe.classList.add("hidden");
     button.classList.add("font-bold", "text-xl");
+    button.classList.remove("dark:text-gray-300", "text-gray-800");
     newRecipe.classList.remove("hidden");
 
     this.#recipeActiveTranslatable = newRecipeTranslatable;
@@ -121,7 +123,7 @@ class RecipeController {
       }
 
       let matchEnd = indexOfFilter + filter.length;
-      button.innerHTML = `${button.innerText.substring(0, indexOfFilter)}<span class="font-bold">${button.innerText.substring(indexOfFilter, matchEnd)}</span>${button.innerText.substring(matchEnd)}`;
+      button.innerHTML = `${button.innerText.substring(0, indexOfFilter)}<span class="font-bold text-cosmic dark:text-lilac">${button.innerText.substring(indexOfFilter, matchEnd)}</span>${button.innerText.substring(matchEnd)}`;
       button.classList.remove("hidden");
     }
   }
@@ -131,28 +133,6 @@ class RecipeController {
       if (button.dataset.translatable === this.#recipeActiveTranslatable)
         return button;
     }
-  }
-}
-
-class Recipes {
-  #recipes = [];
-
-  addRecipe(recipe) {
-    this.#recipes.push(new Recipe(recipe));
-  }
-}
-
-class Recipe {
-  #ingredients = [];
-  constructor(recipeJson) {
-
-  }
-}
-
-class Ingredient {
-  #alternatives = [];
-  constructor(name) {
-
   }
 }
 
