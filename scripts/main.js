@@ -12,6 +12,7 @@ import { Rng } from "./rng.js";
 import { Emojiful } from "./emojiful.js";
 import { Hinge } from "./hinge.js";
 import { RecipeController } from "./recipes.js";
+import { UtilityFocusToggler } from "./utilityFocusToggler.js";
 
 document.addEventListener("DOMContentLoaded", load);
 
@@ -29,6 +30,7 @@ let rng = undefined;
 let emojiful = undefined;
 let hinge = undefined;
 let recipeController = undefined;
+let utilityFocusToggler = undefined;
 
 setupTranslator();
 
@@ -49,6 +51,7 @@ function load() {
   setupEmojiful();
   setupHinge();
   setupRecipes();
+  setupUtilityFocusToggler();
 
   applyDependencies();
   applyDynamicText();
@@ -210,6 +213,12 @@ function setupRecipes() {
   const recipes = document.getElementsByClassName("recipe");
 
   recipeController = new RecipeController(recipeList, recipes);
+}
+
+function setupUtilityFocusToggler() {
+  const utils = document.getElementById("utils").children[0];
+
+  utilityFocusToggler = new UtilityFocusToggler(utils);
 }
 
 function applyDependencies() {
