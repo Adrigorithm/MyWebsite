@@ -216,7 +216,7 @@ function setupRecipes() {
 }
 
 function setupUtilityFocusToggler() {
-  const utils = document.getElementById("utils").children[0];
+  const utils = document.getElementById("utils").children;
 
   utilityFocusToggler = new UtilityFocusToggler(utils);
 }
