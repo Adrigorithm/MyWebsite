@@ -3,7 +3,7 @@ class UtilityFocusToggler {
   #activeDiv = null;
   #unfocusButton = undefined;
 
-  constructor(utilityContainer) {
+  constructor(utilityContainer, focusDefault) {
     this.#utilities = utilityContainer[0].children;
     this.#unfocusButton = utilityContainer[1];
 
@@ -11,23 +11,36 @@ class UtilityFocusToggler {
       this.unfocusDiv(this.#activeDiv);
     });
 
+    let focusDivButton = null;
+
     for (const utility of this.#utilities) {
-      utility.querySelector(".toggle-focus").addEventListener("click", (e) => {
+      let focusButton = this.getFocusButton(utility);
+
+      if (utility.id === focusDefault)
+        focusDivButton = focusButton
+
+      focusButton.addEventListener("click", (e) => {
         const button = e.target;
 
-        if (button.innerHTML === "[ + ]") {
+        if (button.innerText === "[ + ]") {
           this.focusDiv(utility);
           this.#activeDiv = utility;
           this.#unfocusButton.classList.remove("hidden");
-          button.innerHTML = "[ - ]";
+          button.innerHtml = "[ - ]";
         } else {
           this.unfocusDiv(utility);
           this.#activeDiv = null;
           this.#unfocusButton.classList.add("hidden");
-          button.innerHTML = "[ + ]"
+          button.innerHtml = "[ + ]"
         }
       })
     }
+
+    focusDivButton?.click();
+  }
+
+  getFocusButton(div) {
+    return div.querySelector(".toggle-focus");
   }
 
   focusDiv(div) {
