@@ -8,7 +8,7 @@ class UtilityFocusToggler {
     this.#unfocusButton = utilityContainer[1];
 
     this.#unfocusButton.addEventListener("click", () => {
-      this.unfocusDiv(this.#activeDiv);
+      this.getFocusButton(this.#activeDiv).click();
     });
 
     let focusDivButton = null;
@@ -20,23 +20,36 @@ class UtilityFocusToggler {
         focusDivButton = focusButton
 
       focusButton.addEventListener("click", (e) => {
-        const button = e.target;
+        const button = e.currentTarget;
 
-        if (button.innerText === "[ + ]") {
+        if (button.dataset.icon === "expand") {
           this.focusDiv(utility);
           this.#activeDiv = utility;
           this.#unfocusButton.classList.remove("hidden");
-          button.innerHtml = "[ - ]";
+          button.dataset.icon = "contract";
+          const svgs = this.getFocusModeSvgs(button);
+          svgs.expand.classList.add("hidden");
+          svgs.contract.classList.remove("hidden");
         } else {
           this.unfocusDiv(utility);
           this.#activeDiv = null;
           this.#unfocusButton.classList.add("hidden");
-          button.innerHtml = "[ + ]"
+          button.dataset.icon = "expand"
+          const svgs = this.getFocusModeSvgs(button);
+          svgs.expand.classList.remove("hidden");
+          svgs.contract.classList.add("hidden");
         }
       })
     }
 
     focusDivButton?.click();
+  }
+
+  getFocusModeSvgs(button) {
+    return {
+      expand: button.children[1],
+      contract: button.children[0]
+    }
   }
 
   getFocusButton(div) {

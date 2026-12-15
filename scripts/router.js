@@ -40,10 +40,14 @@ class Router {
     window.addEventListener("hashchange", (e) => {
       this.closeNavbar(true);
       this.navigate(
-        e.oldURL.substring(e.oldURL.lastIndexOf("/") + 2),
-        e.newURL.substring(e.newURL.lastIndexOf("/") + 2),
+        this.getHash(e.oldURL),
+        this.getHash(e.newURL),
       );
     });
+  }
+
+  getHash(url) {
+    return url.substring(url.indexOf("#") + 1);
   }
 
   closeNavbar(updateStyles) {
