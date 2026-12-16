@@ -214,7 +214,7 @@ function setupRecipes() {
   const recipeList = document.getElementById("recipes-list");
   const recipes = document.getElementsByClassName("recipe");
 
-  recipeController = new RecipeController(recipeList, recipes);
+  recipeController = new RecipeController(recipeList, recipes, translator);
 }
 
 function setupUtilityFocusToggler() {

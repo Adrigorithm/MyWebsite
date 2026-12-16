@@ -219,8 +219,9 @@ const DutchTranslations = new Map()
   .set("ingredients", "Ingrediënten")
   .set("servings", "Porties:")
   .set("instructions", "Instructies")
-  .set("unitGrammes", "g")
-  .set("unitPieces", "st")
-  .set("unitTsp", "tl");
+  .set("unitG", "g")
+  .set("unitP", "st")
+  .set("unitTsp", "tl")
+  .set("unitKg", "kg");
 
 export { DutchTranslations }

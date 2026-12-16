@@ -4,11 +4,12 @@ class RecipeController {
   #initialisationDone = false;
   #recipeActiveTranslatable = "recipe0Title";
   #recipes = [];
+  #translator = null;
 
-  constructor(recipeList, recipes) {
+  constructor(recipeList, recipes, translator) {
     this.#recipeList = recipeList;
     this.#recipes = recipes;
-
+    this.#translator = translator;
     this.#recipeListSearch = recipeList.children[0];
     this.#recipeListSearch.addEventListener("input", (e) => {
       if (this.#initialisationDone)
@@ -41,6 +42,25 @@ class RecipeController {
           const amountSpan = ingredientComponents[0];
           const unitSpan = ingredientComponents[1];
           let amount = amountSpan.dataset.base * servings;
+          let activeLanguage = translator.getActiveLanguage();
+
+          switch (unitSpan.dataset.translatable) {
+            case "unitG":
+              if (amount >= 1000) {
+                amount = (amount / 1000).toFixed(3);
+                unitSpan.innerText = translator.translateWord("unitKg", activeLanguage);
+              } else {
+                amount = amount.toFixed();
+              }
+
+              break;
+            case "unitKg":
+              break;
+            case "unitP":
+              break;
+            case "unitTsp":
+              break;
+          }
 
           switch (unitSpan.innerText) {
             case "g":

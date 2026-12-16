@@ -216,8 +216,9 @@ const EnglishTranslations = new Map()
   .set("ingredients", "Ingrediënten")
   .set("servings", "Porties:")
   .set("instructions", "Instructies")
-  .set("unitGrammes", "g")
-  .set("unitPieces", "p")
-  .set("unitTsp", "tsp");
+  .set("unitG", "g")
+  .set("unitP", "p")
+  .set("unitTsp", "tsp")
+  .set("unitKg", "kg");
 
 export { EnglishTranslations }
