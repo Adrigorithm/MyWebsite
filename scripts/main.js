@@ -179,6 +179,7 @@ function setupRng() {
     rngElement.querySelector("#rngLowerBound"),
     rngElement.querySelector("#rngUpperBound"),
     rngElement.querySelector("#rngGenerate"),
+    rngElement.querySelector("#rngClear"),
     rngElement.querySelector("#rngErrors"),
     rngElement.querySelector("#rngNumber"),
     translator,
@@ -194,6 +195,7 @@ function setupEmojiful() {
   emojiful = new Emojiful(
     emojifulElement.querySelector("#emojifulContainer"),
     emojifulElement.querySelector("#emojifulGenerate"),
+    emojifulElement.querySelector("#emojifulClear"),
     document.getElementById("emojiful-datapack-generator"),
     document.getElementById("overlay")
   );

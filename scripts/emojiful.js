@@ -6,7 +6,7 @@ class Emojiful {
   #emojiDomList = undefined;
   #packMcmetaStr = '{"pack":{"pack_format":6,"description":"Emojiful emojis!"}}';
 
-  constructor(emojifulContainer, emojifulGenerate, emojifulDatapackGenerator, overlay) {
+  constructor(emojifulContainer, emojifulGenerate, emojifulClear, emojifulDatapackGenerator, overlay) {
     this.#emojifulDatapackGenerator = emojifulDatapackGenerator;
     this.#overlay = overlay;
     this.#emojiDomList = emojifulDatapackGenerator.getElementsByClassName("emojis")[0];
@@ -18,6 +18,10 @@ class Emojiful {
       this.#emojifulDatapackGenerator.classList.remove("hidden");
       emojifulGenerate.disabled = false;
     });
+
+    emojifulClear.addEventListener("click", () => {
+      emojifulContainer.value = "";
+    })
 
     emojifulDatapackGenerator.children[2].children[0].addEventListener("click", () => {
       this.setAllButtonsActive();

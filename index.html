@@ -1948,20 +1948,27 @@
 
                         <div id="rngErrors" class="text-center"></div>
 
-                        <button
-                            id="rngGenerate"
-                            class="underline"
-                            data-translatable="generate"
-                        >
-                            Generate!
-                        </button>
-
                         <p
                             id="rngNumber"
                             class="dark:text-gray-300 text-gray-800 text-center text-4xl"
                         >
                             :3
                         </p>
+
+                        <div class="flex mt-2 text-3xl justify-center">
+                            <button
+                                id="rngGenerate"
+                                class="text-gray-300 dark:text-gray-800 bg-cosmic dark:bg-lilac p-1 w-1/3"
+                            >
+                                &gt;
+                            </button>
+                            <button
+                                id="rngClear"
+                                class="dark:text-gray-300 text-gray-800  border-cosmic dark:border-lilac border-4 border-solid p-1 w-1/10"
+                            >
+                                x
+                            </button>
+                        </div>
                     </section>
 
                     <section
@@ -2062,7 +2069,7 @@
                             </div>
                         </div>
 
-                        <div class="flex flex-col sm:flex-row sm:gap-3">
+                        <div class="flex flex-col sm:flex-row sm:gap-3 justify-center mt-2">
                             <label
                                 data-translatable="emojifulInstruction8"
                                 for="emojifulContainer"
@@ -2077,13 +2084,20 @@
                             />
                         </div>
 
-                        <button
-                            id="emojifulGenerate"
-                            class="underline"
-                            data-translatable="generate"
-                        >
-                            Generate!
-                        </button>
+                        <div class="flex mt-2 text-3xl justify-center">
+                            <button
+                                id="emojifulGenerate"
+                                class="text-gray-300 dark:text-gray-800 bg-cosmic dark:bg-lilac p-1 w-1/3"
+                            >
+                                &gt;
+                            </button>
+                            <button
+                                id="emojifulClear"
+                                class="dark:text-gray-300 text-gray-800  border-cosmic dark:border-lilac border-4 border-solid p-1 w-1/10"
+                            >
+                                x
+                            </button>
+                        </div>
                     </section>
                 </div>
                 <button class="hidden">See all utilities</button>

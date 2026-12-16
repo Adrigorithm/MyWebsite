@@ -122,7 +122,6 @@ const DutchTranslations = new Map()
   .set("rngText", "Genereert een getal tussen twee gehele getallen.")
   .set("lowerBound", "Ondergrens (inclusief)")
   .set("upperBound", "Bovengrens (inclusief)")
-  .set("generate", "Genereer!")
   .set("lower<Upper", "Lagere nummer moet kleiner zijn dan hogere nummer")
   .set(
     "lower>Limit",

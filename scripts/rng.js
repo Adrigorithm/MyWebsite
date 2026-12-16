@@ -12,6 +12,7 @@ class Rng {
     lowerBound,
     upperBound,
     generateButton,
+    clearButton,
     errorOutput,
     generatedNumberField,
     translator,
@@ -31,11 +32,22 @@ class Rng {
       this.generate();
       generateButton.disabled = false;
     });
+
+    clearButton.addEventListener("click", () => {
+      this.#lowerBound.value = "";
+      this.#upperBound.value = "";
+      this.#errorOutput.replaceChildren();
+      this.setDefaultOutputValue();
+    })
+  }
+
+  setDefaultOutputValue() {
+    this.#generatedNumberField.innerHTML = ":3";
   }
 
   generate() {
     if (!this.isValid()) {
-      this.#generatedNumberField.innerHTML = ":3";
+      this.setDefaultOutputValue();
       this.setErrors();
     } else {
       this.#generatedNumberField.innerHTML = this.getRandomIntInclusive(
