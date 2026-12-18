@@ -47,7 +47,12 @@ class Router {
   }
 
   getHash(url) {
-    return url.substring(url.indexOf("#") + 1);
+    let hashIndex = url.indexOf("#");
+
+    if (hashIndex === -1)
+      return "";
+
+    return url.substring(hashIndex + 1);
   }
 
   closeNavbar(updateStyles) {

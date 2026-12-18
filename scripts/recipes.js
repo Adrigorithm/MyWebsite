@@ -55,37 +55,20 @@ class RecipeController {
 
               break;
             case "unitKg":
-              break;
-            case "unitP":
-              break;
-            case "unitTsp":
-              break;
-          }
-
-          switch (unitSpan.innerText) {
-            case "g":
-              if (amount >= 1000) {
-                amount = (amount / 1000).toFixed(3);
-                unitSpan.innerText = "kg";
-              } else {
-                amount = amount.toFixed();
-              }
-
-              break;
-            case "kg":
               if (amount >= 1000) {
                 amount = (amount / 1000).toFixed(3);
               }
               else {
                 amount = amount.toFixed();
-                unitSpan.innerText = "g";
+                unitSpan.innerText = translator.translateWord("unitG", activeLanguage);
               }
 
               break;
-            case "p":
+            case "unitP":
               amount = amount.toFixed();
+
               break;
-            case "tsp":
+            case "unitTsp":
               amount = (amount * 4).toFixed() / 4;
 
               break;
