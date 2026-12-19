@@ -49,6 +49,7 @@ class RecipeController {
               if (amount >= 1000) {
                 amount = (amount / 1000).toFixed(3);
                 unitSpan.innerText = translator.translateWord("unitKg", activeLanguage);
+                unitSpan.dataset.translatable = "unitKg";
               } else {
                 amount = amount.toFixed();
               }
@@ -61,6 +62,7 @@ class RecipeController {
               else {
                 amount = amount.toFixed();
                 unitSpan.innerText = translator.translateWord("unitG", activeLanguage);
+                unitSpan.dataset.translatable = "unitG";
               }
 
               break;

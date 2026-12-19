@@ -219,6 +219,7 @@ const GermanTranslations = new Map()
   .set("groundNutmeg", "gemalen nootmuskaat")
   .set("groundCloves", "gemalen kruidnagel")
   .set("milkCoconut", "kokosmelk")
+  .set("powderBaking", "bakpoeder")
   .set("ingredients", "Ingrediënten")
   .set("servings", "Porties:")
   .set("instructions", "Instructies");
