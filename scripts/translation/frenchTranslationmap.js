@@ -133,28 +133,64 @@ const FrenchTranslations = new Map()
   )
   .set("blackBeauty", "Ma reine des ténèbres")
   .set("emojiful", "Générateur de packs de données Emojiful")
-  .set("emojifulText", "Transforme le code HTML de l'interface utilisateur de Discord en datapacks \"Emojiful\".")
-  .set("missingDateEvent", "Choisis le dernier « Quoi » si tu préfères être surpris·e :3")
-  .set("missingDateDate", "Je n'ai pas encore maîtrisé la télépathie, en attendant, choisis une date :3")
-  .set("invalidDateDate", "Le voyage dans le temps n'est malheureusement pas mon fort")
-  .set("missingDateLocation", "Le néant ? Choisis un endroit dans l'univers observable :3")
-  .set("hingeNotice", "Ne partage <b>pas</b> ce site, il est uniquement pour tes yeux :)")
-  .set("hingeNotice0", "Ce que tu envoies ici n'est jamais vu que par <b>toi</b> (et par moi quand tu m'envoies le code à la fin)")
-  .set("hingeNotice1", "Je n'ai inclus que des options auxquelles je dirais oui, donc aucune mauvaise réponse n'est possible ^.^")
+  .set(
+    "emojifulText",
+    'Transforme le code HTML de l\'interface utilisateur de Discord en datapacks "Emojiful".',
+  )
+  .set(
+    "missingDateEvent",
+    "Choisis le dernier « Quoi » si tu préfères être surpris·e :3",
+  )
+  .set(
+    "missingDateDate",
+    "Je n'ai pas encore maîtrisé la télépathie, en attendant, choisis une date :3",
+  )
+  .set(
+    "invalidDateDate",
+    "Le voyage dans le temps n'est malheureusement pas mon fort",
+  )
+  .set(
+    "missingDateLocation",
+    "Le néant ? Choisis un endroit dans l'univers observable :3",
+  )
+  .set(
+    "hingeNotice",
+    "Ne partage <b>pas</b> ce site, il est uniquement pour tes yeux :)",
+  )
+  .set(
+    "hingeNotice0",
+    "Ce que tu envoies ici n'est jamais vu que par <b>toi</b> (et par moi quand tu m'envoies le code à la fin)",
+  )
+  .set(
+    "hingeNotice1",
+    "Je n'ai inclus que des options auxquelles je dirais oui, donc aucune mauvaise réponse n'est possible ^.^",
+  )
   .set("what", "Quoi")
   .set("where", "Où")
   .set("when", "Quand")
   .set("extraNote", "Note supplémentaire (facultatif) :")
   .set("extraNote0", "Note :")
-  .set("whereInstruction", "Idéalement, choisis un endroit qui n'est pas trop loin pour nous deux. Les villes sont généralement une bonne idée grâce à l'accessibilité et à l'abondance d'infrastructures. Épinglé sur la carte ici se trouve <b>Hasselt</b>. Bien que je ne me limite pas à cela, c'est toujours ma ville la plus proche.")
+  .set(
+    "whereInstruction",
+    "Idéalement, choisis un endroit qui n'est pas trop loin pour nous deux. Les villes sont généralement une bonne idée grâce à l'accessibilité et à l'abondance d'infrastructures. Épinglé sur la carte ici se trouve <b>Hasselt</b>. Bien que je ne me limite pas à cela, c'est toujours ma ville la plus proche.",
+  )
   .set("location", "Lieu :")
   .set("noon", "Midi")
   .set("afternoon", "Après-midi")
   .set("evening", "Soir")
-  .set("whenInstruction", "J'accepte généralement les demandes de rendez-vous (midi-soir) le week-end :). En semaine, les soirées <b>peuvent</b> fonctionner, selon la distance.")
+  .set(
+    "whenInstruction",
+    "J'accepte généralement les demandes de rendez-vous (midi-soir) le week-end :). En semaine, les soirées <b>peuvent</b> fonctionner, selon la distance.",
+  )
   .set("done", "Tout est prêt :)")
-  .set("hingeReview", "Envoie-moi le code ci-dessous via Hinge ou ailleurs (voir en bas à droite :) ).")
-  .set("hingeReview0", "Je l'examinerai au plus vite. Une fois approuvé, je t'enverrai un lieu et une heure précis ^.^ .")
+  .set(
+    "hingeReview",
+    "Envoie-moi le code ci-dessous via Hinge ou ailleurs (voir en bas à droite :) ).",
+  )
+  .set(
+    "hingeReview0",
+    "Je l'examinerai au plus vite. Une fois approuvé, je t'enverrai un lieu et une heure précis ^.^ .",
+  )
   .set("event", "Activité :")
   .set("date", "Date :")
   .set("time", "Heure :")
@@ -165,14 +201,32 @@ const FrenchTranslations = new Map()
   .set("mystery", "mystère")
   .set("hingeDateSuccess", "Code généré :)")
   .set("hingeDateFailure", "Oh non ! Tu as fait un petit bazar :3")
-  .set("emojifulInstruction0", "Tu dois activer les outils de développement pour extraire les émojis. Pour les activer, fais l'une des choses suivantes :")
-  .set("emojifulInstruction1", "Utilise le client bureau et suis <a href=\"https://github.com/BrunoS3D/discord-enable-devtools\" class=\"underline font-bold\">ce guide</a>")
+  .set(
+    "emojifulInstruction0",
+    "Tu dois activer les outils de développement pour extraire les émojis. Pour les activer, fais l'une des choses suivantes :",
+  )
+  .set(
+    "emojifulInstruction1",
+    'Utilise le client bureau et suis <a href="https://github.com/BrunoS3D/discord-enable-devtools" class="underline font-bold">ce guide</a>',
+  )
   .set("emojifulInstruction2", "Utilise Discord via ton <b>navigateur</b>")
   .set("emojifulInstruction3", "Utilise Discord <b>Canary</b> ou <b>PTB</b>")
-  .set("emojifulInstruction4", "Maintenant pour obtenir les émojis (basiquement ce que l'image te montre) :")
-  .set("emojifulInstruction5", "Ouvre les outils de développement avec <b>Ctrl+Shift+I</b>")
-  .set("emojifulInstruction6", "Avec ton menu émoji ouvert, joue avec l'outil sélecteur d'éléments (bouton en haut à gauche) jusqu'à ce que la section émoji que tu veux télécharger soit sélectionnée")
-  .set("emojifulInstruction7", "Copie cet élément entier. <b>Clic droit>Copy>Copy OuterHTML</b> et colle-le dans la zone de texte ci-dessous.")
+  .set(
+    "emojifulInstruction4",
+    "Maintenant pour obtenir les émojis (basiquement ce que l'image te montre) :",
+  )
+  .set(
+    "emojifulInstruction5",
+    "Ouvre les outils de développement avec <b>Ctrl+Shift+I</b>",
+  )
+  .set(
+    "emojifulInstruction6",
+    "Avec ton menu émoji ouvert, joue avec l'outil sélecteur d'éléments (bouton en haut à gauche) jusqu'à ce que la section émoji que tu veux télécharger soit sélectionnée",
+  )
+  .set(
+    "emojifulInstruction7",
+    "Copie cet élément entier. <b>Clic droit>Copy>Copy OuterHTML</b> et colle-le dans la zone de texte ci-dessous.",
+  )
   .set("emojifulInstruction8", "Code HTML")
   .set("emojis", "Emojis")
   .set("category", "Catégorie")
@@ -181,44 +235,108 @@ const FrenchTranslations = new Map()
   .set("recipe2Title", "Biscuits au spéculoos")
   .set("recipes", "Recettes")
   .set("ovenSettings", "Réglages du four")
-  .set("recipe0instruction0", "")
-  .set("recipe0instruction1", "")
-  .set("recipe0instruction2", "")
-  .set("recipe0instruction3", "")
-  .set("recipe0instruction4", "")
-  .set("recipe0instruction5", "")
-  .set("recipe1instruction0", "")
-  .set("recipe1instruction1", "")
-  .set("recipe1instruction2", "")
-  .set("recipe1instruction3", "")
-  .set("recipe1instruction4", "")
-  .set("recipe1instruction5", "")
-  .set("recipe2instruction0", "")
-  .set("recipe2instruction1", "")
-  .set("recipe2instruction2", "")
-  .set("recipe2instruction3", "")
-  .set("recipe2instruction4", "")
-  .set("recipe2instruction5", "")
-  .set("recipe2instruction6", "")
-  .set("recipe2instruction7", "")
-  .set("chocolateDark", "pure chocolade")
-  .set("oilCoconut", "kokosolie")
-  .set("sugarIcing", "bloemsuiker")
-  .set("sugarCane", "rietsuiker")
-  .set("sugerDarkBrown", "donkere basterdsuiker")
-  .set("flourWheat", "tarwebloem")
-  .set("eggs", "eieren")
-  .set("oatmeal", "havermout")
-  .set("bakingSoda", "natriumbicarbonaat")
-  .set("salt", "zout")
-  .set("groundCinnamon", "gemalen kaneel")
-  .set("groundGinger", "gemalen gember")
-  .set("groundNutmeg", "gemalen nootmuskaat")
-  .set("groundCloves", "gemalen kruidnagel")
-  .set("milkCoconut", "kokosmelk")
-  .set("powderBaking", "bakpoeder")
-  .set("ingredients", "Ingrediënten")
-  .set("servings", "Porties:")
-  .set("instructions", "Instructies");
+  .set(
+    "recipe0instruction0",
+    "Faites fondre le chocolat (pas les morceaux de chocolat) avec l'huile de coco au micro-ondes. Sortez-le toutes les 30 secondes pour bien mélanger afin de ne pas surchauffer le chocolat.",
+  )
+  .set(
+    "recipe0instruction1",
+    "Ajoutez le sucre glace et mélangez jusqu'à obtenir une préparation homogène. Faites de même avec la farine.",
+  )
+  .set(
+    "recipe0instruction2",
+    "Ajoutez les œufs un par un en mélangeant bien après chaque ajout.",
+  )
+  .set(
+    "recipe0instruction3",
+    "Répartissez la pâte dans 12 moules à muffins (remplissez-les à environ 80 %. Cela laisse suffisamment de place pour que la pâte gonfle et permet de recouvrir correctement un morceau de chocolat). Ensuite, enfoncez délicatement un morceau de chocolat dans chaque moule jusqu'à ce qu'il soit partiellement recouvert, sans toutefois toucher le fond.",
+  )
+  .set(
+    "recipe0instruction4",
+    "Faites cuire au four. Laissez refroidir pendant trois à cinq minutes avant de déguster.",
+  )
+  .set(
+    "recipe0instruction5",
+    "Ils se conservent trois jours à température ambiante. Réchauffez-les au micro-ondes pendant quinze secondes à 600 W.",
+  )
+  .set(
+    "recipe1instruction0",
+    "Assurez-vous que tous les ingrédients sont prêts, car il est important d'enchaîner les étapes aussi rapidement que possible.",
+  )
+  .set(
+    "recipe1instruction1",
+    "Mélangez tous les sucres avec l'huile de coco fondue. Ajoutez ensuite les œufs, le sel et le bicarbonate de soude, puis mélangez bien.",
+  )
+  .set(
+    "recipe1instruction2",
+    "Ajoutez les flocons d'avoine et le lait de coco et mélangez jusqu'à obtenir une préparation homogène. Incorporez enfin les pépites de chocolat.",
+  )
+  .set(
+    "recipe1instruction3",
+    "Recouvrez une grille ou une plaque de cuisson de papier sulfurisé et répartissez la pâte sur toute la surface.",
+  )
+  .set(
+    "recipe1instruction4",
+    "Faites cuire au four. Laissez refroidir pendant dix minutes, puis découpez en petits biscuits de la taille souhaitée à l'aide d'un couteau bien aiguisé.",
+  )
+  .set(
+    "recipe1instruction5",
+    "Ils se conservent cinq jours à température ambiante.",
+  )
+  .set(
+    "recipe2instruction0",
+    "Faites fondre l'huile de coco et ajoutez le sucre. Incorporez les œufs un par un en mélangeant bien.",
+  )
+  .set(
+    "recipe2instruction1",
+    "Dans un autre bol, mélangez la farine, la levure chimique et toutes les épices.",
+  )
+  .set(
+    "recipe2instruction2",
+    "Ajoutez un tiers de ce mélange à la préparation à base d'huile de coco et de sucre, puis mélangez jusqu'à obtenir une préparation homogène. Répétez l'opération deux fois avec les tiers restants.",
+  )
+  .set(
+    "recipe2instruction3",
+    "Formez une boule avec toute la pâte et enveloppez-la dans du film alimentaire. Placez-la au réfrigérateur pendant au moins 30 minutes.",
+  )
+  .set(
+    "recipe2instruction4",
+    "Sur une surface plane, prélevez un morceau de pâte et étalez-le au rouleau. Découpez les formes de votre choix sur une épaisseur d'environ trois à cinq millimètres.",
+  )
+  .set(
+    "recipe2instruction5",
+    "Les biscuits gonflent très peu, vous pouvez donc les disposer assez près les uns des autres sur du papier sulfurisé, sur une grille ou une plaque de cuisson.",
+  )
+  .set(
+    "recipe2instruction6",
+    "Répétez les deux étapes précédentes jusqu'à ce que la ou les plaques de cuisson soient remplies.",
+  )
+  .set(
+    "recipe2instruction7",
+    "Ils se conservent quelques jours à température ambiante, mais si vous en avez préparé une grande quantité, la congélation peut être utile.",
+  )
+  .set("chocolateDark", "chocolat noir")
+  .set("oilCoconut", "huile de coco")
+  .set("sugarIcing", "sucre glace")
+  .set("sugarCane", "sucre de canne")
+  .set("sugarDarkBrown", "cassonade brune foncée")
+  .set("flourWheat", "farine de blé")
+  .set("eggs", "œufs")
+  .set("oatmeal", "flocons d'avoine")
+  .set("bakingSoda", "bicarbonate de soude")
+  .set("salt", "sel")
+  .set("groundCinnamon", "cannelle moulue")
+  .set("groundGinger", "gingembre moulu")
+  .set("groundNutmeg", "noix de muscade moulue")
+  .set("groundCloves", "clous de girofle moulus")
+  .set("milkCoconut", "lait de coco")
+  .set("powderBaking", "levure chimique")
+  .set("ingredients", "Ingrédients")
+  .set("servings", "Portions :")
+  .set("instructions", "Instructions")
+  .set("unitG", "g")
+  .set("unitP", "pce")
+  .set("unitTsp", "c. à c.")
+  .set("unitKg", "kg");
 
-export { FrenchTranslations }
+export { FrenchTranslations };

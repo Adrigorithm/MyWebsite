@@ -130,28 +130,61 @@ const EnglishTranslations = new Map()
   )
   .set("blackBeauty", "My queen of darkness")
   .set("emojiful", "Emojiful datapack generator")
-  .set("emojifulText", "Transforms discord's frontend HTML into \"Emojiful\" datapacks.")
-  .set("missingDateEvent", "Pick the last \"What\" if you prefer to be surprised :3")
-  .set("missingDateDate", "I have yet to master telepathy, in the meantime, set a date :3")
+  .set(
+    "emojifulText",
+    'Transforms discord\'s frontend HTML into "Emojiful" datapacks.',
+  )
+  .set(
+    "missingDateEvent",
+    'Pick the last "What" if you prefer to be surprised :3',
+  )
+  .set(
+    "missingDateDate",
+    "I have yet to master telepathy, in the meantime, set a date :3",
+  )
   .set("invalidDateDate", "Time traveling is not my strong suit unfortunately")
-  .set("missingDateLocation", "The nothingness? Pick a place in the observable universe :3")
-  .set("hingeNotice", "Please do <b>not</b> share this site, it is for your eyes only :)")
-  .set("hingeNotice0", "What you send here is only ever <b>seen by you</b> (and me when you send me the code at the end)")
-  .set("hingeNotice1", "I only included options I would say yes to, so no wrong answers are possible ^.^")
+  .set(
+    "missingDateLocation",
+    "The nothingness? Pick a place in the observable universe :3",
+  )
+  .set(
+    "hingeNotice",
+    "Please do <b>not</b> share this site, it is for your eyes only :)",
+  )
+  .set(
+    "hingeNotice0",
+    "What you send here is only ever <b>seen by you</b> (and me when you send me the code at the end)",
+  )
+  .set(
+    "hingeNotice1",
+    "I only included options I would say yes to, so no wrong answers are possible ^.^",
+  )
   .set("what", "What")
   .set("where", "Where")
   .set("when", "When")
   .set("extraNote", "Extra note (optional):")
   .set("extraNote0", "Note:")
-  .set("whereInstruction", "Ideally pick a location that is not too far for either of us. Cities are usually a good idea due to accessibility and abundance of facilities. Pinned on the map here is <b>Hasselt</b>. While I do not limit myself to it, it is still my closest city.")
+  .set(
+    "whereInstruction",
+    "Ideally pick a location that is not too far for either of us. Cities are usually a good idea due to accessibility and abundance of facilities. Pinned on the map here is <b>Hasselt</b>. While I do not limit myself to it, it is still my closest city.",
+  )
   .set("location", "Location:")
   .set("noon", "Noon")
   .set("afternoon", "Afternoon")
   .set("evening", "Evening")
-  .set("whenInstruction", "I usually comply with date requests (noon-evening) in the weekend :). On weekdays, evenings <b>may</b> work, depending on distance.")
+  .set(
+    "whenInstruction",
+    "I usually comply with date requests (noon-evening) in the weekend :). On weekdays, evenings <b>may</b> work, depending on distance.",
+  )
   .set("done", "All done :)")
-  .set("hingeReview", "Send me the code below through Hinge or somewhere else (see bottom right corner :) ).")
-  .set("hingeReview0", "I will review it ASAP. When approved, I shall send you specific location and time ^.^ .")
+  .set(
+    "hingeReview",
+    "Send me the code below through Hinge or somewhere else (see bottom right corner :) ).",
+  )
+  .set(
+    "hingeReview0",
+    "I will review it ASAP. When approved, I shall send you specific location and time ^.^ .",
+  )
   .set("event", "Event:")
   .set("date", "Date:")
   .set("time", "Time:")
@@ -162,14 +195,29 @@ const EnglishTranslations = new Map()
   .set("mystery", "mystery")
   .set("hingeDateSuccess", "Code generated :)")
   .set("hingeDateFailure", "Oh no! You did an oopsie :3")
-  .set("emojifulInstruction0", "You need to enable dev tools to get extract the emojis. To enable them do one of the following:")
-  .set("emojifulInstruction1", "Use desktop client and follow <a href=\"https://github.com/BrunoS3D/discord-enable-devtools\" class=\"underline font-bold\">this guide</a>")
+  .set(
+    "emojifulInstruction0",
+    "You need to enable dev tools to get extract the emojis. To enable them do one of the following:",
+  )
+  .set(
+    "emojifulInstruction1",
+    'Use desktop client and follow <a href="https://github.com/BrunoS3D/discord-enable-devtools" class="underline font-bold">this guide</a>',
+  )
   .set("emojifulInstruction2", "Use Discord through your <b>browser</b>")
   .set("emojifulInstruction3", "Use Discord <b>Canary</b> or <b>PTB</b>")
-  .set("emojifulInstruction4", "Now to get the emojis (basically what the image shows you):")
+  .set(
+    "emojifulInstruction4",
+    "Now to get the emojis (basically what the image shows you):",
+  )
   .set("emojifulInstruction5", "Open dev tools with <b>ctrl+shift+i</b>")
-  .set("emojifulInstruction6", "With your emoji menu open, play with the element picker (top left button) tool until the emoji section you want to download is selected")
-  .set("emojifulInstruction7", "Copy that entire element. <b>RMB>Copy>Copy OuterHTML</b> and paste it in the textbox below.")
+  .set(
+    "emojifulInstruction6",
+    "With your emoji menu open, play with the element picker (top left button) tool until the emoji section you want to download is selected",
+  )
+  .set(
+    "emojifulInstruction7",
+    "Copy that entire element. <b>RMB>Copy>Copy OuterHTML</b> and paste it in the textbox below.",
+  )
   .set("emojifulInstruction8", "HTML code")
   .set("emojis", "Emojis")
   .set("category", "Category")
@@ -178,26 +226,86 @@ const EnglishTranslations = new Map()
   .set("recipe2Title", "Speculoos biscuits")
   .set("recipes", "Recipes")
   .set("ovenSettings", "Oven settings")
-  .set("recipe0instruction0", "Melt the chocolate (not the chips) together with the coconut oil in the microwave. Take it out every 30 seconds to stir well, so the chocolate doesn’t overheat.")
-  .set("recipe0instruction1", "Add the powdered sugar and stir until smooth. Do the same with the flour.")
-  .set("recipe0instruction2", "Add the eggs one at a time, mixing well after each addition.")
-  .set("recipe0instruction3", "Divide the batter among 12 muffin cups (fill them about 80% full. This allows enough room for the batter to rise and enough batter to cover a piece of chocolate). Once done, gently press a piece of chocolate into each cup until it is (partially) covered but doesn’t quite touch the bottom.")
-  .set("recipe0instruction4", "Bake. Let them cool for three to five minutes before eating.")
-  .set("recipe0instruction5", "They can be stored at room temperature for three days. Reheat them for fifteen seconds in the microwave at 600W.")
-  .set("recipe1instruction0", "")
-  .set("recipe1instruction1", "")
-  .set("recipe1instruction2", "")
-  .set("recipe1instruction3", "")
-  .set("recipe1instruction4", "")
-  .set("recipe1instruction5", "")
-  .set("recipe2instruction0", "")
-  .set("recipe2instruction1", "")
-  .set("recipe2instruction2", "")
-  .set("recipe2instruction3", "")
-  .set("recipe2instruction4", "")
-  .set("recipe2instruction5", "")
-  .set("recipe2instruction6", "")
-  .set("recipe2instruction7", "")
+  .set(
+    "recipe0instruction0",
+    "Melt the chocolate (not the chocolate pieces), together with the coconut oil in a microwave. Take it out every 30 seconds to stir well, so you don't overheat the chocolate.",
+  )
+  .set(
+    "recipe0instruction1",
+    "Add the icing sugar and stir until smooth. Do the same with the flour.",
+  )
+  .set(
+    "recipe0instruction2",
+    "Add the eggs one at a time, mixing well after each addition.",
+  )
+  .set(
+    "recipe0instruction3",
+    "Divide the batter between 12 muffin moulds (fill them to about 80%. This leaves enough room for rising and enough batter to cover a piece of chocolate). Once done, gently push a piece of chocolate into each mould until it is (partially) covered but does not quite touch the bottom.",
+  )
+  .set(
+    "recipe0instruction4",
+    "Bake. Leave to cool for three to five minutes before eating.",
+  )
+  .set(
+    "recipe0instruction5",
+    "They can be kept at room temperature for three days. Reheat them in the microwave for fifteen seconds at 600W.",
+  )
+  .set(
+    "recipe1instruction0",
+    "Make sure all the ingredients are ready, as it is important to complete the steps as quickly as possible.",
+  )
+  .set(
+    "recipe1instruction1",
+    "Combine all the sugar and melted coconut oil. Then add the eggs, salt and baking soda and mix well.",
+  )
+  .set(
+    "recipe1instruction2",
+    "Add the oatmeal and coconut milk and mix until smooth. Finally, stir in the chocolate chips.",
+  )
+  .set(
+    "recipe1instruction3",
+    "Cover an oven rack or baking tray with baking paper and spread the dough over the entire surface.",
+  )
+  .set(
+    "recipe1instruction4",
+    "Bake. Leave to cool for ten minutes and cut into smaller cookies of your desired size using a sharp knife.",
+  )
+  .set(
+    "recipe1instruction5",
+    "They can be kept at room temperature for five days.",
+  )
+  .set(
+    "recipe2instruction0",
+    "Melt the coconut oil and add the sugar. Stir in the eggs one at a time, mixing well.",
+  )
+  .set(
+    "recipe2instruction1",
+    "In another bowl, combine the flour, baking powder and all the spices.",
+  )
+  .set(
+    "recipe2instruction2",
+    "Add one third of this mixture to the coconut oil and sugar mixture and stir until smooth. Repeat this twice (for the remaining thirds).",
+  )
+  .set(
+    "recipe2instruction3",
+    "Shape all the dough into a ball and wrap it in cling film. Place it in the fridge for at least 30 minutes.",
+  )
+  .set(
+    "recipe2instruction4",
+    "On a flat surface, take some dough from the ball and roll it out. Cut out shapes of your choice, approximately three to five millimetres thick.",
+  )
+  .set(
+    "recipe2instruction5",
+    "The cookies barely rise, so they can be placed close together on baking paper on an oven rack or baking tray.",
+  )
+  .set(
+    "recipe2instruction6",
+    "Repeat the previous two steps until the baking tray(s) are full.",
+  )
+  .set(
+    "recipe2instruction7",
+    "They can be kept at room temperature for a few days, but if you've made a large batch, freezing them might be useful.",
+  )
   .set("chocolateDark", "dark chocolate")
   .set("oilCoconut", "coconut oil")
   .set("sugarIcing", "icing sugar")
@@ -205,21 +313,21 @@ const EnglishTranslations = new Map()
   .set("sugarDarkBrown", "dark brown sugar")
   .set("flourWheat", "wheat flour")
   .set("eggs", "eggs")
-  .set("oatmeal", "oatmeal")
+  .set("oatmeal", "rolled oats")
   .set("bakingSoda", "baking soda")
   .set("salt", "salt")
-  .set("groundCinnamon", "cinnamon ground")
-  .set("groundGinger", "ginger ground")
-  .set("groundNutmeg", "nutmeg ground")
+  .set("groundCinnamon", "ground cinnamon")
+  .set("groundGinger", "ground ginger")
+  .set("groundNutmeg", "ground nutmeg")
   .set("groundCloves", "ground cloves")
   .set("milkCoconut", "coconut milk")
   .set("powderBaking", "baking powder")
-  .set("ingredients", "Ingrediënten")
-  .set("servings", "Porties:")
-  .set("instructions", "Instructies")
+  .set("ingredients", "Ingredients")
+  .set("servings", "Servings:")
+  .set("instructions", "Instructions")
   .set("unitG", "g")
-  .set("unitP", "p")
+  .set("unitP", "pcs")
   .set("unitTsp", "tsp")
   .set("unitKg", "kg");
 
-export { EnglishTranslations }
+export { EnglishTranslations };

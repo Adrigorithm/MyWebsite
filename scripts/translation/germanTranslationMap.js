@@ -122,10 +122,7 @@ const GermanTranslations = new Map()
   .set("rngText", "Generiert eine Zahl zwischen zwei Ganzzahlen.")
   .set("lowerBound", "Untere Grenze (einschließlich)")
   .set("upperBound", "Obere Grenze (einschließlich)")
-  .set(
-    "lower<Upper",
-    "Die untere Zahl muss kleiner sein als die obere Zahl",
-  )
+  .set("lower<Upper", "Die untere Zahl muss kleiner sein als die obere Zahl")
   .set(
     "lower>Limit",
     `Der untere Wert muss eine Zahl sein, die größer oder gleich <b>${Number.MIN_SAFE_INTEGER}</b> ist`,
@@ -136,28 +133,61 @@ const GermanTranslations = new Map()
   )
   .set("blackBeauty", "Meine Königin der Dunkelheit")
   .set("emojiful", "Emojiful-Datenpaket-Generator")
-  .set("emojifulText", "Wandelt den HTML-Code des Discord-Frontends in \"Emojiful\"-Datapacks um.")
-  .set("missingDateEvent", "Wähle das letzte \"Was\", wenn du lieber überrascht werden möchtest :3")
-  .set("missingDateDate", "Ich habe noch keine Telepathie gemeistert, stell bis dahin einfach ein Datum ein :3")
+  .set(
+    "emojifulText",
+    'Wandelt den HTML-Code des Discord-Frontends in "Emojiful"-Datapacks um.',
+  )
+  .set(
+    "missingDateEvent",
+    'Wähle das letzte "Was", wenn du lieber überrascht werden möchtest :3',
+  )
+  .set(
+    "missingDateDate",
+    "Ich habe noch keine Telepathie gemeistert, stell bis dahin einfach ein Datum ein :3",
+  )
   .set("invalidDateDate", "Zeitreisen ist leider nicht meine Stärke")
-  .set("missingDateLocation", "Das Nichts? Wähle einen Ort im beobachtbaren Universum :3")
-  .set("hingeNotice", "Bitte teile diese Seite <b>nicht</b>, sie ist nur für deine Augen bestimmt :)")
-  .set("hingeNotice0", "Was du hier sendest, wird <b>nur von dir</b> gesehen (und von mir, wenn du mir den Code am Ende schickst)")
-  .set("hingeNotice1", "Ich habe nur Optionen aufgenommen, zu denen ich Ja sagen würde, also sind keine falschen Antworten möglich ^.^")
+  .set(
+    "missingDateLocation",
+    "Das Nichts? Wähle einen Ort im beobachtbaren Universum :3",
+  )
+  .set(
+    "hingeNotice",
+    "Bitte teile diese Seite <b>nicht</b>, sie ist nur für deine Augen bestimmt :)",
+  )
+  .set(
+    "hingeNotice0",
+    "Was du hier sendest, wird <b>nur von dir</b> gesehen (und von mir, wenn du mir den Code am Ende schickst)",
+  )
+  .set(
+    "hingeNotice1",
+    "Ich habe nur Optionen aufgenommen, zu denen ich Ja sagen würde, also sind keine falschen Antworten möglich ^.^",
+  )
   .set("what", "Was")
   .set("where", "Wo")
   .set("when", "Wann")
   .set("extraNote", "Zusätzliche Notiz (optional):")
   .set("extraNote0", "Notiz:")
-  .set("whereInstruction", "Wähle idealerweise einen Ort, der für uns beide nicht zu weit entfernt ist. Städte sind aufgrund der Erreichbarkeit und der Vielzahl an Möglichkeiten meist eine gute Idee. Hier auf der Karte markiert ist <b>Hasselt</b>. Auch wenn ich mich nicht darauf beschränke, ist es dennoch meine nächstgelegene Stadt.")
+  .set(
+    "whereInstruction",
+    "Wähle idealerweise einen Ort, der für uns beide nicht zu weit entfernt ist. Städte sind aufgrund der Erreichbarkeit und der Vielzahl an Möglichkeiten meist eine gute Idee. Hier auf der Karte markiert ist <b>Hasselt</b>. Auch wenn ich mich nicht darauf beschränke, ist es dennoch meine nächstgelegene Stadt.",
+  )
   .set("location", "Ort:")
   .set("noon", "Mittag")
   .set("afternoon", "Nachmittag")
   .set("evening", "Abend")
-  .set("whenInstruction", "Ich gehe meistens auf Date-Anfragen ein (Mittag-Abend) am Wochenende :). Unter der Woche können Abende <b>möglicherweise</b> klappen, je nach Entfernung.")
+  .set(
+    "whenInstruction",
+    "Ich gehe meistens auf Date-Anfragen ein (Mittag-Abend) am Wochenende :). Unter der Woche können Abende <b>möglicherweise</b> klappen, je nach Entfernung.",
+  )
   .set("done", "Alles erledigt :)")
-  .set("hingeReview", "Schick mir den untenstehenden Code über Hinge oder woanders (siehe unten rechts :) ).")
-  .set("hingeReview0", "Ich werde ihn so schnell wie möglich prüfen. Bei Genehmigung schicke ich dir einen konkreten Ort und eine Uhrzeit ^.^ .")
+  .set(
+    "hingeReview",
+    "Schick mir den untenstehenden Code über Hinge oder woanders (siehe unten rechts :) ).",
+  )
+  .set(
+    "hingeReview0",
+    "Ich werde ihn so schnell wie möglich prüfen. Bei Genehmigung schicke ich dir einen konkreten Ort und eine Uhrzeit ^.^ .",
+  )
   .set("event", "Aktivität:")
   .set("date", "Datum:")
   .set("time", "Uhrzeit:")
@@ -168,14 +198,29 @@ const GermanTranslations = new Map()
   .set("mystery", "Mysterium")
   .set("hingeDateSuccess", "Code generiert :)")
   .set("hingeDateFailure", "Oh nein! Du hast ein Oops gemacht :3")
-  .set("emojifulInstruction0", "Du musst Dev Tools aktivieren, um die Emojis zu extrahieren. Um sie zu aktivieren, tue eines der folgenden:")
-  .set("emojifulInstruction1", "Verwende den Desktop-Client und folge <a href=\"https://github.com/BrunoS3D/discord-enable-devtools\" class=\"underline font-bold\">dieser Anleitung</a>")
+  .set(
+    "emojifulInstruction0",
+    "Du musst Dev Tools aktivieren, um die Emojis zu extrahieren. Um sie zu aktivieren, tue eines der folgenden:",
+  )
+  .set(
+    "emojifulInstruction1",
+    'Verwende den Desktop-Client und folge <a href="https://github.com/BrunoS3D/discord-enable-devtools" class="underline font-bold">dieser Anleitung</a>',
+  )
   .set("emojifulInstruction2", "Verwende Discord über deinen <b>Browser</b>")
   .set("emojifulInstruction3", "Verwende Discord <b>Canary</b> oder <b>PTB</b>")
-  .set("emojifulInstruction4", "Um nun die Emojis zu bekommen (im Grunde das, was das Bild dir zeigt):")
+  .set(
+    "emojifulInstruction4",
+    "Um nun die Emojis zu bekommen (im Grunde das, was das Bild dir zeigt):",
+  )
   .set("emojifulInstruction5", "Öffne Dev Tools mit <b>Ctrl+Shift+I</b>")
-  .set("emojifulInstruction6", "Mit deinem Emoji-Menü offen, spiele mit dem Element Picker (obere linke Taste) Werkzeug herum, bis der Emoji-Abschnitt, den du herunterladen möchtest, ausgewählt ist")
-  .set("emojifulInstruction7", "Kopiere dieses gesamte Element. <b>RMT>Kopieren>Copy OuterHTML</b> und füge es im Textfeld unten ein.")
+  .set(
+    "emojifulInstruction6",
+    "Mit deinem Emoji-Menü offen, spiele mit dem Element Picker (obere linke Taste) Werkzeug herum, bis der Emoji-Abschnitt, den du herunterladen möchtest, ausgewählt ist",
+  )
+  .set(
+    "emojifulInstruction7",
+    "Kopiere dieses gesamte Element. <b>RMT>Kopieren>Copy OuterHTML</b> und füge es im Textfeld unten ein.",
+  )
   .set("emojifulInstruction8", "HTML-Code")
   .set("emojis", "Emojis")
   .set("category", "Kategorie")
@@ -184,44 +229,105 @@ const GermanTranslations = new Map()
   .set("recipe2Title", "Spekulatius-Kekse")
   .set("recipes", "Rezepte")
   .set("ovenSettings", "Ofeneinstellungen")
-  .set("recipe0instruction0", "")
-  .set("recipe0instruction1", "")
-  .set("recipe0instruction2", "")
-  .set("recipe0instruction3", "")
-  .set("recipe0instruction4", "")
-  .set("recipe0instruction5", "")
-  .set("recipe1instruction0", "")
-  .set("recipe1instruction1", "")
-  .set("recipe1instruction2", "")
-  .set("recipe1instruction3", "")
-  .set("recipe1instruction4", "")
-  .set("recipe1instruction5", "")
-  .set("recipe2instruction0", "")
-  .set("recipe2instruction1", "")
-  .set("recipe2instruction2", "")
-  .set("recipe2instruction3", "")
-  .set("recipe2instruction4", "")
-  .set("recipe2instruction5", "")
-  .set("recipe2instruction6", "")
-  .set("recipe2instruction7", "")
-  .set("chocolateDark", "pure chocolade")
-  .set("oilCoconut", "kokosolie")
-  .set("sugarIcing", "bloemsuiker")
-  .set("sugarCane", "rietsuiker")
-  .set("sugerDarkBrown", "donkere basterdsuiker")
-  .set("flourWheat", "tarwebloem")
-  .set("eggs", "eieren")
-  .set("oatmeal", "havermout")
-  .set("bakingSoda", "natriumbicarbonaat")
-  .set("salt", "zout")
-  .set("groundCinnamon", "gemalen kaneel")
-  .set("groundGinger", "gemalen gember")
-  .set("groundNutmeg", "gemalen nootmuskaat")
-  .set("groundCloves", "gemalen kruidnagel")
-  .set("milkCoconut", "kokosmelk")
-  .set("powderBaking", "bakpoeder")
-  .set("ingredients", "Ingrediënten")
-  .set("servings", "Porties:")
-  .set("instructions", "Instructies");
+  .set(
+    "recipe0instruction0",
+    "Die Schokolade (nicht die Schokoladenstücke) zusammen mit dem Kokosöl in der Mikrowelle schmelzen. Alle 30 Sekunden herausnehmen und gut umrühren, damit die Schokolade nicht überhitzt.",
+  )
+  .set(
+    "recipe0instruction1",
+    "Den Puderzucker hinzufügen und glatt rühren. Anschließend genauso mit dem Mehl verfahren.",
+  )
+  .set(
+    "recipe0instruction2",
+    "Die Eier einzeln hinzufügen und nach jeder Zugabe gut verrühren.",
+  )
+  .set(
+    "recipe0instruction3",
+    "Den Teig auf 12 Muffinförmchen verteilen (diese zu etwa 80 % füllen. So bleibt genügend Platz zum Aufgehen und genug Teig, um ein Stück Schokolade zu bedecken). Anschließend vorsichtig ein Stück Schokolade in jede Form drücken, bis es teilweise bedeckt ist, ohne den Boden ganz zu berühren.",
+  )
+  .set(
+    "recipe0instruction4",
+    "Backen. Vor dem Verzehr drei bis fünf Minuten abkühlen lassen.",
+  )
+  .set(
+    "recipe0instruction5",
+    "Sie sind bei Raumtemperatur drei Tage haltbar. Für fünfzehn Sekunden bei 600 W in der Mikrowelle erwärmen.",
+  )
+  .set(
+    "recipe1instruction0",
+    "Alle Zutaten bereitlegen, denn es ist wichtig, die einzelnen Schritte möglichst schnell hintereinander auszuführen.",
+  )
+  .set(
+    "recipe1instruction1",
+    "Den gesamten Zucker mit dem geschmolzenen Kokosöl vermischen. Anschließend die Eier, das Salz und das Natron hinzufügen und gut verrühren.",
+  )
+  .set(
+    "recipe1instruction2",
+    "Die Haferflocken und die Kokosmilch hinzufügen und zu einer homogenen Masse verrühren. Zum Schluss die Schokoladentropfen unterheben.",
+  )
+  .set(
+    "recipe1instruction3",
+    "Ein Backgitter oder Backblech mit Backpapier auslegen und den Teig auf der gesamten Fläche verteilen.",
+  )
+  .set(
+    "recipe1instruction4",
+    "Backen. Zehn Minuten abkühlen lassen und anschließend mit einem scharfen Messer in kleinere Kekse der gewünschten Größe schneiden.",
+  )
+  .set("recipe1instruction5", "Sie sind bei Raumtemperatur fünf Tage haltbar.")
+  .set(
+    "recipe2instruction0",
+    "Das Kokosöl schmelzen und den Zucker hinzufügen. Die Eier einzeln unterrühren und jeweils gut vermischen.",
+  )
+  .set(
+    "recipe2instruction1",
+    "In einer anderen Schüssel das Mehl, das Backpulver und alle Gewürze vermischen.",
+  )
+  .set(
+    "recipe2instruction2",
+    "Ein Drittel der Mehlmischung zur Kokosöl-Zucker-Mischung geben und glatt rühren. Dies zweimal mit den restlichen Dritteln wiederholen.",
+  )
+  .set(
+    "recipe2instruction3",
+    "Den gesamten Teig zu einer Kugel formen und in Frischhaltefolie wickeln. Mindestens 30 Minuten in den Kühlschrank legen.",
+  )
+  .set(
+    "recipe2instruction4",
+    "Auf einer ebenen Arbeitsfläche etwas Teig von der Kugel nehmen und ausrollen. Formen nach Belieben mit einer Dicke von etwa drei bis fünf Millimetern ausstechen.",
+  )
+  .set(
+    "recipe2instruction5",
+    "Die Kekse gehen nur wenig auf und können daher mit geringem Abstand auf Backpapier auf einem Backgitter oder Backblech platziert werden.",
+  )
+  .set(
+    "recipe2instruction6",
+    "Die beiden vorherigen Schritte wiederholen, bis das oder die Backbleche voll sind.",
+  )
+  .set(
+    "recipe2instruction7",
+    "Sie sind bei Raumtemperatur einige Tage haltbar. Wenn jedoch eine größere Menge zubereitet wurde, kann das Einfrieren sinnvoll sein.",
+  )
+  .set("chocolateDark", "Zartbitterschokolade")
+  .set("oilCoconut", "Kokosöl")
+  .set("sugarIcing", "Puderzucker")
+  .set("sugarCane", "Rohrzucker")
+  .set("sugarDarkBrown", "dunkler brauner Zucker")
+  .set("flourWheat", "Weizenmehl")
+  .set("eggs", "Eier")
+  .set("oatmeal", "Haferflocken")
+  .set("bakingSoda", "Natron")
+  .set("salt", "Salz")
+  .set("groundCinnamon", "gemahlener Zimt")
+  .set("groundGinger", "gemahlener Ingwer")
+  .set("groundNutmeg", "gemahlene Muskatnuss")
+  .set("groundCloves", "gemahlene Nelken")
+  .set("milkCoconut", "Kokosmilch")
+  .set("powderBaking", "Backpulver")
+  .set("ingredients", "Zutaten")
+  .set("servings", "Portionen:")
+  .set("instructions", "Zubereitung")
+  .set("unitG", "g")
+  .set("unitP", "Stk.")
+  .set("unitTsp", "TL")
+  .set("unitKg", "kg");
 
-export { GermanTranslations }
+export { GermanTranslations };

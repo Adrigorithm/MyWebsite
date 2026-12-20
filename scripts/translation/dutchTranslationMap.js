@@ -102,10 +102,7 @@ const DutchTranslations = new Map()
     "openSourceText",
     "Software die ik gebruik en maak (en soms aan bijdraag) is bijna uitsluitend open source. Ik probeer meer mensen <b>OSS te laten gebruiken en FOSS als geheel te waarderen</b>. Enkele voorbeelden zijn Zed in plaats van Jetbrains, LibreOffice in plaats van MS Office, Matrix in plaats van Teams... de lijst gaat maar door. Ik heb een paar mensen van de universiteit in de wereld van FOSS gebracht en zelfs mijn moeder gebruikt nu GNU/Linux!",
   )
-  .set(
-    "adriTemplater",
-    "Een eenvoudige templating-engine geschreven in Python",
-  )
+  .set("adriTemplater", "Een eenvoudige templating-engine geschreven in Python")
   .set("adribot", "Een discord-bot geschreven in C#")
   .set(
     "websiteText",
@@ -133,28 +130,61 @@ const DutchTranslations = new Map()
   )
   .set("blackBeauty", "Mijn koningin van de duisternis")
   .set("emojiful", "Emojiful-datapakketgenerator")
-  .set("emojifulText", "Zet de HTML van de Discord-frontend om in \"Emojiful\"-datapakketten")
-  .set("missingDateEvent", "Kies de laatste \"Wat\" als je liever verrast wordt :3")
-  .set("missingDateDate", "Ik heb nog geen telepathie onder de knie, stel ondertussen maar een datum in :3")
+  .set(
+    "emojifulText",
+    'Zet de HTML van de Discord-frontend om in "Emojiful"-datapakketten',
+  )
+  .set(
+    "missingDateEvent",
+    'Kies de laatste "Wat" als je liever verrast wordt :3',
+  )
+  .set(
+    "missingDateDate",
+    "Ik heb nog geen telepathie onder de knie, stel ondertussen maar een datum in :3",
+  )
   .set("invalidDateDate", "Tijdreizen is helaas niet mijn sterkste kant")
-  .set("missingDateLocation", "Het niets? Kies een plek in het waarneembare universum :3")
-  .set("hingeNotice", "Deel deze site alsjeblieft <b>niet</b>, deze is alleen voor jouw ogen bestemd :)")
-  .set("hingeNotice0", "Wat je hier stuurt wordt alleen ooit door <b>jou</b> gezien (en door mij als je me de code aan het einde stuurt)")
-  .set("hingeNotice1", "Ik heb alleen opties toegevoegd waar ik ja tegen zou zeggen, dus foute antwoorden zijn niet mogelijk ^.^")
+  .set(
+    "missingDateLocation",
+    "Het niets? Kies een plek in het waarneembare universum :3",
+  )
+  .set(
+    "hingeNotice",
+    "Deel deze site alsjeblieft <b>niet</b>, deze is alleen voor jouw ogen bestemd :)",
+  )
+  .set(
+    "hingeNotice0",
+    "Wat je hier stuurt wordt alleen ooit door <b>jou</b> gezien (en door mij als je me de code aan het einde stuurt)",
+  )
+  .set(
+    "hingeNotice1",
+    "Ik heb alleen opties toegevoegd waar ik ja tegen zou zeggen, dus foute antwoorden zijn niet mogelijk ^.^",
+  )
   .set("what", "Wat")
   .set("where", "Waar")
   .set("when", "Wanneer")
   .set("extraNote", "Extra notitie (optioneel):")
   .set("extraNote0", "Notitie:")
-  .set("whereInstruction", "Kies idealiter een locatie die voor ons allebei niet te ver weg is. Steden zijn meestal een goed idee vanwege bereikbaarheid en het overaanbod aan faciliteiten. Hier op de kaart gepind staat <b>Hasselt</b>. Hoewel ik me er niet toe beperk, is het nog steeds mijn dichtstbijzijnde stad.")
+  .set(
+    "whereInstruction",
+    "Kies idealiter een locatie die voor ons allebei niet te ver weg is. Steden zijn meestal een goed idee vanwege bereikbaarheid en het overaanbod aan faciliteiten. Hier op de kaart gepind staat <b>Hasselt</b>. Hoewel ik me er niet toe beperk, is het nog steeds mijn dichtstbijzijnde stad.",
+  )
   .set("location", "Locatie:")
   .set("noon", "Middag")
   .set("afternoon", "Namiddag")
   .set("evening", "Avond")
-  .set("whenInstruction", "Ik ga meestal akkoord met date-verzoeken (middag-avond) in het weekend :). Op weekdagen kunnen avonden <b>mogelijk</b> werken, afhankelijk van de afstand.")
+  .set(
+    "whenInstruction",
+    "Ik ga meestal akkoord met date-verzoeken (middag-avond) in het weekend :). Op weekdagen kunnen avonden <b>mogelijk</b> werken, afhankelijk van de afstand.",
+  )
   .set("done", "Helemaal klaar :)")
-  .set("hingeReview", "Stuur me de onderstaande code via Hinge of ergens anders (zie rechtsonder :) ).")
-  .set("hingeReview0", "Ik bekijk hem zo snel mogelijk. Zodra goedgekeurd, stuur ik je een specifieke locatie en tijd ^.^ .")
+  .set(
+    "hingeReview",
+    "Stuur me de onderstaande code via Hinge of ergens anders (zie rechtsonder :) ).",
+  )
+  .set(
+    "hingeReview0",
+    "Ik bekijk hem zo snel mogelijk. Zodra goedgekeurd, stuur ik je een specifieke locatie en tijd ^.^ .",
+  )
   .set("event", "Activiteit:")
   .set("date", "Datum:")
   .set("time", "Tijd:")
@@ -165,14 +195,29 @@ const DutchTranslations = new Map()
   .set("mystery", "mysterie")
   .set("hingeDateSuccess", "Code gegenereerd :)")
   .set("hingeDateFailure", "Oh nee! Je deed een oepsie :3")
-  .set("emojifulInstruction0", "Je moet dev tools inschakelen om de emojis te extraheren. Om ze in te schakelen doe je een van het volgende:")
-  .set("emojifulInstruction1", "Gebruik de desktop client en volg <a href=\"https://github.com/BrunoS3D/discord-enable-devtools\" class=\"underline font-bold\">deze gids</a>")
+  .set(
+    "emojifulInstruction0",
+    "Je moet dev tools inschakelen om de emojis te extraheren. Om ze in te schakelen doe je een van het volgende:",
+  )
+  .set(
+    "emojifulInstruction1",
+    'Gebruik de desktop client en volg <a href="https://github.com/BrunoS3D/discord-enable-devtools" class="underline font-bold">deze gids</a>',
+  )
   .set("emojifulInstruction2", "Gebruik Discord via je <b>browser</b>")
   .set("emojifulInstruction3", "Gebruik Discord <b>Canary</b> of <b>PTB</b>")
-  .set("emojifulInstruction4", "Nu om de emojis te krijgen (basisch wat de afbeelding je laat zien):")
+  .set(
+    "emojifulInstruction4",
+    "Nu om de emojis te krijgen (basisch wat de afbeelding je laat zien):",
+  )
   .set("emojifulInstruction5", "Open dev tools met <b>ctrl+shift+i</b>")
-  .set("emojifulInstruction6", "Met je emoji-menu open, speel met de elementpicker (knop linksboven) tot het emoji-sectie dat je wilt downloaden geselecteerd is")
-  .set("emojifulInstruction7", "Kopieer dat volledige element. <b>RMB>Kopiëren>Copy OuterHTML</b> en plak het in het tekstvak hieronder.")
+  .set(
+    "emojifulInstruction6",
+    "Met je emoji-menu open, speel met de elementpicker (knop linksboven) tot het emoji-sectie dat je wilt downloaden geselecteerd is",
+  )
+  .set(
+    "emojifulInstruction7",
+    "Kopieer dat volledige element. <b>RMB>Kopiëren>Copy OuterHTML</b> en plak het in het tekstvak hieronder.",
+  )
   .set("emojifulInstruction8", "HTML-code")
   .set("emojis", "Emojis")
   .set("category", "Categorie")
@@ -181,26 +226,86 @@ const DutchTranslations = new Map()
   .set("recipe2Title", "Speculooskoekjes")
   .set("recipes", "Recepten")
   .set("ovenSettings", "Oveninstellingen")
-  .set("recipe0instruction0", "Smelt de chocolade (niet de stukjes), gecombineerd met de kokosolie in een microgolfoven. Neem het elke 30 seconden eruit om goed te roeren, zo oververhit je dit chocolade niet.")
-  .set("recipe0instruction1", "Voeg bloemsuiker toe roer homogeen. Doe hetzelfde met de bloem.")
-  .set("recipe0instruction2", "Voeg de eieren een voor een toe en mix goed tussen toevoeging van ieder ei.")
-  .set("recipe0instruction3", "Verdeel het beslag over 12 muffinvormpjes (Vul ze voor ongeveer 80%. Dit zorgt voor voldoende plaats om te rijzen en voldoende deeg om een stukje chocolade te bedekken). Als dit klaar is, duw voorzichtig een stukje chocolade in elk vormpje tot het (deels) bedekt is maar de bodem net niet raakt.")
-  .set("recipe0instruction4", "Bak. Laat het drie tot vijf minuten af koelen voor consumptie.")
-  .set("recipe0instruction5", "Ze kunnen drie dagen op kamertemperatuur blijven. Verwarm ze voor vijftien seconden in de microgolfoven op 600W.")
-  .set("recipe1instruction0", "Zorg dat alle ingrediënten klaar staan want het is belangrijk dat de stappen zich zo snel mogelijk opvolgen.")
-  .set("recipe1instruction1", "Combineer alle suiker en gesmolten kokosolie. Voeg daarna de eieren, het zout en natriumbicarbonaat toe en mix goed.")
-  .set("recipe1instruction2", "Doe de havermout en kokosmelk erbij en maak homogeen. Roer als laatste de chocoladedruppels erdoor.")
-  .set("recipe1instruction3", "Bedek een ovenrooster of plaat met bakpapier en verdeel het deeg over de hele plaat.")
-  .set("recipe1instruction4", "Bak. Laat het tien minuten afkoelen en snij het in kleinere koekjes van gewenst formaat met een scherm mes.")
-  .set("recipe1instruction5", "Ze kunnen vijf dagen in kamertemperatuur blijven.")
-  .set("recipe2instruction0", "Smelt de kokosolie en voeg de suiker erbij. Roer een voor een de eieren er goed in.")
-  .set("recipe2instruction1", "In een andere kom, combineer de bloem, bakpoeder en alle kruiden.")
-  .set("recipe2instruction2", "Voeg een derde hiervan toe aan het kokosolie-suikermengsel een roer homogeen. Herhaal dit 2 keer (voor de overige derdes).")
-  .set("recipe2instruction3", "Maak een bal van all het deeg en wikkel het in vershoudfolie. Steek het in de koelkast voor minstends 30 minuten.")
-  .set("recipe2instruction4", "Op en effen ondergrond, neem wat deeg van de bal en rol het uit. Snij vormpjes naar keuze uit van ongeveer drie tot vijf milimeter dik.")
-  .set("recipe2instruction5", "De koekjes rijzen heel weinig dus mogen ze rakelings op bakpapier op een ovenrooster of plaat liggen.")
-  .set("recipe2instruction6", "Herhaal vorige twee stappen tot de bakplaat(en) vol is/zijn.")
-  .set("recipe2instruction7", "Ze kunnen een paar dagen in kamertemperatuur blijven maar indien er veel gemaakt zijn is een diepvries misschien nuttig.")
+  .set(
+    "recipe0instruction0",
+    "Smelt de chocolade (niet de stukjes), gecombineerd met de kokosolie in een microgolfoven. Neem het elke 30 seconden eruit om goed te roeren, zo oververhit je dit chocolade niet.",
+  )
+  .set(
+    "recipe0instruction1",
+    "Voeg bloemsuiker toe roer homogeen. Doe hetzelfde met de bloem.",
+  )
+  .set(
+    "recipe0instruction2",
+    "Voeg de eieren een voor een toe en mix goed tussen toevoeging van ieder ei.",
+  )
+  .set(
+    "recipe0instruction3",
+    "Verdeel het beslag over 12 muffinvormpjes (Vul ze voor ongeveer 80%. Dit zorgt voor voldoende plaats om te rijzen en voldoende deeg om een stukje chocolade te bedekken). Als dit klaar is, duw voorzichtig een stukje chocolade in elk vormpje tot het (deels) bedekt is maar de bodem net niet raakt.",
+  )
+  .set(
+    "recipe0instruction4",
+    "Bak. Laat het drie tot vijf minuten af koelen voor consumptie.",
+  )
+  .set(
+    "recipe0instruction5",
+    "Ze kunnen drie dagen op kamertemperatuur blijven. Verwarm ze voor vijftien seconden in de microgolfoven op 600W.",
+  )
+  .set(
+    "recipe1instruction0",
+    "Zorg dat alle ingrediënten klaar staan want het is belangrijk dat de stappen zich zo snel mogelijk opvolgen.",
+  )
+  .set(
+    "recipe1instruction1",
+    "Combineer alle suiker en gesmolten kokosolie. Voeg daarna de eieren, het zout en natriumbicarbonaat toe en mix goed.",
+  )
+  .set(
+    "recipe1instruction2",
+    "Doe de havermout en kokosmelk erbij en maak homogeen. Roer als laatste de chocoladedruppels erdoor.",
+  )
+  .set(
+    "recipe1instruction3",
+    "Bedek een ovenrooster of plaat met bakpapier en verdeel het deeg over de hele plaat.",
+  )
+  .set(
+    "recipe1instruction4",
+    "Bak. Laat het tien minuten afkoelen en snij het in kleinere koekjes van gewenst formaat met een scherm mes.",
+  )
+  .set(
+    "recipe1instruction5",
+    "Ze kunnen vijf dagen in kamertemperatuur blijven.",
+  )
+  .set(
+    "recipe2instruction0",
+    "Smelt de kokosolie en voeg de suiker erbij. Roer een voor een de eieren er goed in.",
+  )
+  .set(
+    "recipe2instruction1",
+    "In een andere kom, combineer de bloem, bakpoeder en alle kruiden.",
+  )
+  .set(
+    "recipe2instruction2",
+    "Voeg een derde hiervan toe aan het kokosolie-suikermengsel een roer homogeen. Herhaal dit 2 keer (voor de overige derdes).",
+  )
+  .set(
+    "recipe2instruction3",
+    "Maak een bal van all het deeg en wikkel het in vershoudfolie. Steek het in de koelkast voor minstends 30 minuten.",
+  )
+  .set(
+    "recipe2instruction4",
+    "Op en effen ondergrond, neem wat deeg van de bal en rol het uit. Snij vormpjes naar keuze uit van ongeveer drie tot vijf milimeter dik.",
+  )
+  .set(
+    "recipe2instruction5",
+    "De koekjes rijzen heel weinig dus mogen ze rakelings op bakpapier op een ovenrooster of plaat liggen.",
+  )
+  .set(
+    "recipe2instruction6",
+    "Herhaal vorige twee stappen tot de bakplaat(en) vol is/zijn.",
+  )
+  .set(
+    "recipe2instruction7",
+    "Ze kunnen een paar dagen in kamertemperatuur blijven maar indien er veel gemaakt zijn is een diepvries misschien nuttig.",
+  )
   .set("chocolateDark", "pure chocolade")
   .set("oilCoconut", "kokosolie")
   .set("sugarIcing", "bloemsuiker")
@@ -225,4 +330,4 @@ const DutchTranslations = new Map()
   .set("unitTsp", "tl")
   .set("unitKg", "kg");
 
-export { DutchTranslations }
+export { DutchTranslations };
