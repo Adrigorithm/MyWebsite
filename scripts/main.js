@@ -37,7 +37,6 @@ setupTranslator();
 function load() {
   setupRouter();
   setupAssetsLoader();
-  setupClickIndicator();
   setupConfigurator();
   setupActiveLanguageButton();
   setupAutoTyper();
@@ -49,9 +48,11 @@ function load() {
   setupSliders();
   setupRng();
   setupEmojiful();
-  setupHinge();
+  // setupHinge();
   setupRecipes();
   setupUtilityFocusToggler();
+  setupClickIndicator();
+  setupClickEventHandler();
 
   applyDependencies();
   applyDynamicText();
@@ -85,6 +86,19 @@ function setupClickIndicator() {
   let paw = document.getElementById("clickIndicator");
 
   clickIndicator = new ClickIndicator(paw);
+}
+
+function setupClickEventHandler() {
+  document.addEventListener("click", (e) => {
+    clickIndicator.handleClick(e);
+    configurator.handleClick(e);
+  })
+}
+
+function setupKeyUpEventHandler() {
+  document.addEventListener("keyup", (e) => {
+    configurator.handleKeyUp(e);
+  });
 }
 
 function setupTranslator() {
