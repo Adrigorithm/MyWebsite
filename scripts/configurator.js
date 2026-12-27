@@ -48,6 +48,16 @@ class Configurator {
       });
     }
 
+    document.addEventListener("click", (e) => {
+      if (e.target.id === "overlay")
+        this.close();
+    });
+
+    document.addEventListener("keyup", (e) => {
+      if (e.key === "Escape")
+        this.close();
+    })
+
     this.#applyChangesButton.addEventListener("click", (e) => {
       this.saveSettings(
         this.#selectionLanguage?.dataset.lang ?? this.#originalLanguageCode,

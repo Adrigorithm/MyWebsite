@@ -60,13 +60,19 @@ class UtilityFocusToggler {
     for (const utility of this.#utilities) {
       if (utility !== div)
         utility.classList.add("hidden");
+      else
+        utility.classList.remove("border-l-4");
     }
   }
 
   unfocusDiv(div) {
-    for (const utility of this.#utilities) {
+    for (let i = 0; i < this.#utilities.length; i++) {
+      const utility = this.#utilities[i];
+
       if (utility !== div)
         utility.classList.remove("hidden");
+      else if (i > 0)
+        utility.classList.add("border-l-4");
     }
   }
 }
