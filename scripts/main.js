@@ -53,6 +53,7 @@ function load() {
   setupUtilityFocusToggler();
   setupClickIndicator();
   setupClickEventHandler();
+  setupKeyUpEventHandler();
 
   applyDependencies();
   applyDynamicText();
@@ -91,12 +92,14 @@ function setupClickIndicator() {
 function setupClickEventHandler() {
   document.addEventListener("click", (e) => {
     clickIndicator.handleClick(e);
+    emojiful.handleClick(e);
     configurator.handleClick(e);
   })
 }
 
 function setupKeyUpEventHandler() {
   document.addEventListener("keyup", (e) => {
+    emojiful.handleKeyUp(e);
     configurator.handleKeyUp(e);
   });
 }

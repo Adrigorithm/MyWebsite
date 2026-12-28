@@ -5,6 +5,7 @@ class Emojiful {
   #overlay = undefined;
   #emojiDomList = undefined;
   #packMcmetaStr = '{"pack":{"pack_format":6,"description":"Emojiful emojis!"}}';
+  #isActive = false;
 
   constructor(emojifulContainer, emojifulGenerate, emojifulClear, emojifulDatapackGenerator, overlay) {
     this.#emojifulDatapackGenerator = emojifulDatapackGenerator;
@@ -16,6 +17,7 @@ class Emojiful {
       this.processHtml(emojifulContainer.value);
       this.#overlay.classList.remove("hidden");
       this.#emojifulDatapackGenerator.classList.remove("hidden");
+      this.#isActive = true;
       emojifulGenerate.disabled = false;
     });
 
@@ -45,9 +47,26 @@ class Emojiful {
     }
   }
 
+  handleClick(e) {
+    if (!this.#isActive)
+      return;
+
+    if (e.target.id === "overlay")
+      this.close();
+  }
+
+  handleKeyUp(e) {
+    if (!this.#isActive)
+      return;
+
+    if (e.key === "Escape")
+      this.close();
+  }
+
   close() {
     this.#emojifulDatapackGenerator.classList.add("hidden");
     this.#overlay.classList.add("hidden");
+    this.#isActive = false;
   }
 
   processHtml(htmlString) {
