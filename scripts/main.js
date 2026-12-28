@@ -92,6 +92,7 @@ function setupClickIndicator() {
 function setupClickEventHandler() {
   document.addEventListener("click", (e) => {
     clickIndicator.handleClick(e);
+    router.handleClick(e);
     emojiful.handleClick(e);
     configurator.handleClick(e);
   })
@@ -100,6 +101,7 @@ function setupClickEventHandler() {
 function setupKeyUpEventHandler() {
   document.addEventListener("keyup", (e) => {
     emojiful.handleKeyUp(e);
+    router.handleKeyUp(e);
     configurator.handleKeyUp(e);
   });
 }

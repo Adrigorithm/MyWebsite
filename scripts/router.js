@@ -2,6 +2,8 @@ class Router {
   #navbar;
   #navbarControls;
   #contents;
+  #overlay;
+  #isActive = false;
 
   #isNavbarFirstShow = true;
 
@@ -9,6 +11,7 @@ class Router {
     this.#navbar = navbar;
     this.#navbarControls = navbarControls;
     this.#contents = contents;
+    this.#overlay = document.getElementById("overlay");
   }
 
   setup() {
@@ -46,6 +49,22 @@ class Router {
     });
   }
 
+  handleClick(e) {
+    if (!this.#isActive)
+      return;
+
+    if (e.target.id === "overlay")
+      this.closeNavbar(true);
+  }
+
+  handleKeyUp(e) {
+    if (!this.#isActive)
+      return;
+
+    if (e.key === "Escape")
+      this.closeNavbar(true);
+  }
+
   getHash(url) {
     let hashIndex = url.indexOf("#");
 
@@ -56,6 +75,8 @@ class Router {
   }
 
   closeNavbar(updateStyles) {
+    this.#isActive = false;
+    this.#overlay.classList.replace("flex", "hidden");
     let navbarNav = this.#navbar.parentElement;
     navbarNav.style.marginLeft = `-${navbarNav.clientWidth}px`;
 
@@ -67,6 +88,8 @@ class Router {
   }
 
   openNavbar() {
+    this.#isActive = true;
+    this.#overlay.classList.replace("hidden", "flex");
     let navbarNav = this.#navbar.parentElement;
     navbarNav.style.marginLeft = 0;
   }
