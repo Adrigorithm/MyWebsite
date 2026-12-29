@@ -13,6 +13,7 @@ import { Emojiful } from "./emojiful.js";
 import { Hinge } from "./hinge.js";
 import { RecipeController } from "./recipes.js";
 import { UtilityFocusToggler } from "./utilityFocusToggler.js";
+import { OverlayController } from "./overlayController.js";
 
 document.addEventListener("DOMContentLoaded", load);
 
@@ -31,10 +32,12 @@ let emojiful = undefined;
 let hinge = undefined;
 let recipeController = undefined;
 let utilityFocusToggler = undefined;
+let overlayController = undefined;
 
 setupTranslator();
 
 function load() {
+  setupOverlayController();
   setupRouter();
   setupAssetsLoader();
   setupConfigurator();
@@ -68,7 +71,7 @@ function setupRouter() {
   let navControls = document.getElementsByClassName("navControl");
   let contents = document.getElementsByClassName("page");
 
-  router = new Router(navbar, navControls, contents);
+  router = new Router(navbar, navControls, contents, overlayController);
 
   router.setup();
   router.navigate(null, location.hash.substring(1));
@@ -106,6 +109,10 @@ function setupKeyUpEventHandler() {
   });
 }
 
+function setupOverlayController() {
+  overlayController = new OverlayController();
+}
+
 function setupTranslator() {
   translator = new Translator();
 
@@ -120,6 +127,7 @@ function setupConfigurator() {
     configuratorElement,
     activateOnClickElements,
     translator,
+    overlayController
   );
 }
 
@@ -216,7 +224,7 @@ function setupEmojiful() {
     emojifulElement.querySelector("#emojifulGenerate"),
     emojifulElement.querySelector("#emojifulClear"),
     document.getElementById("emojiful-datapack-generator"),
-    document.getElementById("overlay")
+    overlayController
   );
 }
 

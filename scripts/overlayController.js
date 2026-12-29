@@ -1,31 +1,38 @@
 class OverlayController {
   #overlay = undefined;
   #isActive = false;
+  #flickerKeyframe = [
+    { opacity: .75 },
+    { opacity: 0 },
+    { opacity: .75 }
+  ];
+  #flickerTiming = {
+    duration: 500,
+    iterations: 3
+  };
 
   constructor() {
     this.#overlay = document.getElementById("overlay");
   }
 
-  tryActivate() {
-    if (this.#isActive)
-      return false;
-
+  activate() {
     this.#isActive = true;
 
     this.#overlay.classList.replace("hidden", "flex");
-
-    return true;
   }
 
-  tryDeactivate() {
-    if (!this.#isActive)
-      return false;
-
+  deactivate() {
     this.#isActive = false;
 
     this.#overlay.classList.replace("flex", "hidden");
+  }
 
-    return true;
+  isActive() {
+    return this.#isActive;
+  }
+
+  flicker() {
+    this.#overlay.animate(this.#flickerKeyframe, this.#flickerTiming);
   }
 }
 

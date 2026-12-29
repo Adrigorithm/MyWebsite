@@ -2,20 +2,25 @@ import { downloadZip } from "./client-zip.js";
 
 class Emojiful {
   #emojifulDatapackGenerator = undefined;
-  #overlay = undefined;
+  #overlayController = undefined;
   #emojiDomList = undefined;
   #packMcmetaStr = '{"pack":{"pack_format":6,"description":"Emojiful emojis!"}}';
   #isActive = false;
 
-  constructor(emojifulContainer, emojifulGenerate, emojifulClear, emojifulDatapackGenerator, overlay) {
+  constructor(emojifulContainer, emojifulGenerate, emojifulClear, emojifulDatapackGenerator, overlayController) {
     this.#emojifulDatapackGenerator = emojifulDatapackGenerator;
-    this.#overlay = overlay;
+    this.#overlayController = overlayController;
     this.#emojiDomList = emojifulDatapackGenerator.getElementsByClassName("emojis")[0];
 
     emojifulGenerate.addEventListener("click", () => {
+      if (this.#overlayController.isActive()) {
+        this.#overlayController.flicker();
+        return;
+      }
+
       emojifulGenerate.disabled = true;
       this.processHtml(emojifulContainer.value);
-      this.#overlay.classList.remove("hidden");
+      this.#overlayController.activate();
       this.#emojifulDatapackGenerator.classList.remove("hidden");
       this.#isActive = true;
       emojifulGenerate.disabled = false;
@@ -65,7 +70,7 @@ class Emojiful {
 
   close() {
     this.#emojifulDatapackGenerator.classList.add("hidden");
-    this.#overlay.classList.add("hidden");
+    this.#overlayController.deactivate();
     this.#isActive = false;
   }
 

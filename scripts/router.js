@@ -2,16 +2,16 @@ class Router {
   #navbar;
   #navbarControls;
   #contents;
-  #overlay;
+  #overlayController;
   #isActive = false;
 
   #isNavbarFirstShow = true;
 
-  constructor(navbar, navbarControls, contents) {
+  constructor(navbar, navbarControls, contents, overlayController) {
     this.#navbar = navbar;
     this.#navbarControls = navbarControls;
     this.#contents = contents;
-    this.#overlay = document.getElementById("overlay");
+    this.#overlayController = overlayController;
   }
 
   setup() {
@@ -21,6 +21,11 @@ class Router {
     this.#navbar.style.top = `${headerHeight}px`;
 
     this.#navbarControls[0].addEventListener("click", () => {
+      if (this.#overlayController.isActive()) {
+        this.#overlayController.flicker();
+        return;
+      }
+
       if (this.#isNavbarFirstShow) {
         let navbarNav = this.#navbar.parentElement;
 
@@ -76,7 +81,7 @@ class Router {
 
   closeNavbar(updateStyles) {
     this.#isActive = false;
-    this.#overlay.classList.replace("flex", "hidden");
+    this.#overlayController.deactivate();
     let navbarNav = this.#navbar.parentElement;
     navbarNav.style.marginLeft = `-${navbarNav.clientWidth}px`;
 
@@ -89,7 +94,7 @@ class Router {
 
   openNavbar() {
     this.#isActive = true;
-    this.#overlay.classList.replace("hidden", "flex");
+    this.#overlayController.activate();
     let navbarNav = this.#navbar.parentElement;
     navbarNav.style.marginLeft = 0;
   }
